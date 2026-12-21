@@ -71,7 +71,6 @@ class ListCommand extends Command
 				$class = $callback[0];
 				$method = $callback[1];
 				assert(is_object($class));
-				assert(is_string($method));
 				$row[] = $class::class . '->' . $method . '()';
 			} else {
 				throw new LogicalException('Unknown callback');

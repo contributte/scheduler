@@ -86,7 +86,7 @@ class SchedulerExtension extends CompilerExtension
 						->setFactory($class)
 						->setAutowired(false);
 
-					if ($inject) {
+					if ((bool) $inject) {
 						$jobDefinition->addTag(InjectExtension::TagInject);
 					}
 				}
